@@ -91,7 +91,7 @@ Build AI workflows visually. Drag skills, agents and MCP connectors onto a canva
 ### Data products · 2018 → 2020
 
 - **Boeing Data Analytics Labs** · Sr. Strategic Product Manager<br>
-  Aviation data marketplace serving 150+ operators; cloud costs −45%. Star Performer 2018.
+  Aviation data marketplace serving 150+ operators; cloud costs −45%. Star Performer 2018. Co-invented an ML landing technique that combines weather forecasts with simulation, filed as a Boeing patent.
 
 ### Enterprise systems · 2006 → 2018
 
