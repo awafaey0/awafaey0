@@ -9,16 +9,17 @@
 </picture>
 
 <p align="center">
-  <a href="https://awafaey0.github.io"><img alt="Website" src="https://img.shields.io/badge/model_card-awafaey0.github.io-3b5bdb?style=flat-square"></a>
+  <a href="https://awafaey0.github.io"><img alt="Website" src="https://img.shields.io/badge/CV-awafaey0.github.io-3b5bdb?style=flat-square"></a>
   <a href="https://www.linkedin.com/in/awafaey"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-awafaey-0a66c2?style=flat-square"></a>
   <a href="https://www.productvoyagers.com"><img alt="Product Voyagers" src="https://img.shields.io/badge/writing-Product_Voyagers-ff6719?style=flat-square"></a>
   <a href="https://fustat.ai"><img alt="fustat.ai" src="https://img.shields.io/badge/building-fustat.ai-7048e8?style=flat-square"></a>
   <a href="https://ebs.edu.sa"><img alt="EBS Dx" src="https://img.shields.io/badge/AI_advisor-EBS_Dx-0b8a5b?style=flat-square"></a>
+  <a href="https://maven.com/rituals/eval-lab-hands-on-evals-for-your-ai-idea-step-by-step"><img alt="Eval Lab on Maven" src="https://img.shields.io/badge/teaching-Eval_Lab_on_Maven-d9480f?style=flat-square"></a>
   <a href="https://korba.ai"><img alt="korba.ai" src="https://img.shields.io/badge/building-korba.ai-1f2328?style=flat-square"></a>
 </p>
 
 <p align="center">
-  <code>LLM-as-judge</code> · <code>evals &amp; graders</code> · <code>golden sets</code> · <code>model routing</code> · <code>ensembling</code> · <code>self-consistency</code> · <code>agents</code> · <code>MCP</code> · <code>Claude Code</code>
+  <code>LLM-as-judge</code> · <code>evals &amp; graders</code> · <code>golden sets</code> · <code>human-label agreement</code> · <code>adversarial testing</code> · <code>code-based graders</code> · <code>model routing</code> · <code>ensembling</code> · <code>self-consistency</code> · <code>agents</code> · <code>MCP</code> · <code>Claude Code</code>
 </p>
 
 
@@ -27,12 +28,23 @@
   <img alt="Impact: 4% to 19% GMV share at Delivery Hero, $1.6B revenue protected at Wayfair, 48M Careem users, 20 fustat customers in month one, 150+ Boeing operators, 75 countries." src="assets/evals-light.svg" width="100%">
 </picture>
 
+## Evals: I build them, teach them and open-source them
+
+| | |
+|---|---|
+| **Build** | [fustat.ai](https://fustat.ai): a separate LLM-as-judge scores every critique, validated at **82% agreement with human labels** |
+| **Teach** | [Eval Lab on Maven](https://maven.com/rituals/eval-lab-hands-on-evals-for-your-ai-idea-step-by-step): hands-on evals for your AI idea, step by step. Live cohorts from Jan 2027 |
+| **Open-source** | [product-builders](https://github.com/awafaey0/product-builders): your first eval in 30 minutes, with templates, a worksheet and real model outputs |
+
+**My eval method:** write the rule → freeze a golden set → grade with code first, then an LLM judge checked against humans → attack it with broken bots → swap the model and see if the bar holds.
+
 ## Shipping now
 
 | | What | Proof |
 |---|---|---|
 | **[fustat.ai](https://fustat.ai)** | **Design-Goal Fit.** A critic reviews every screen against the business goal it should move. A separate LLM-as-judge scores the critique on a six-dimension rubric, validated at 82% agreement with human labels; a persona ensemble reaches the verdict, and human overrides teach it the team's bar. | 20 customers in month one |
 | **[EBS Dx](https://ebs.edu.sa)** | **Agentic AI executive education for Saudi leaders.** Role-based learning paths, a Challenge Lab with feedback on every decision, and Saria, an AI learning companion, in Arabic and English. I advise on AI. | Licensed by TVTC & NELC · backed by the Ministry of Investment |
+| **[product-builders](https://github.com/awafaey0/product-builders)** | **Open kits for people who build AI products.** First topic: Eval Lab, your first eval in 30 minutes. Templates, a worksheet and practice data with real model outputs. | Open source · MIT + CC BY |
 | **[korba.ai](https://korba.ai)** | **Build AI workflows visually.** Drag skills, agents and MCP connectors onto a canvas, wire them into flows, and let them run. | 600 users · free for Mac |
 | **[telos](https://github.com/ProductVoyagers/telos)** | The open-source Claude Code plugin behind fustat: critique flows against Key Results, not taste. | Open source |
 | **[pm-os](https://github.com/ritualspm/pm-os)** | The AI-native PM team OS: four agent roles on shared skills and files, installable in Claude Cowork. | Capstone of AI PM Builders |
